@@ -1,0 +1,13 @@
+segment,channel,rev_prior12,rev_ltm,gm_pct_prior12,gm_pct_ltm
+Enterprise,Direct,65504468.0,75561251.0,31.8,31.8
+Enterprise,Distributor,24993834.0,28420016.0,29.1,28.4
+Enterprise,Online marketplace,17926522.0,19490864.0,27.1,22.4
+Enterprise,Partner,19732685.0,22123081.0,31.3,30.6
+Mid-market,Direct,32811191.0,38310536.0,34.7,34.8
+Mid-market,Distributor,31729875.0,36551647.0,32.7,32.5
+Mid-market,Online marketplace,42179036.0,46400009.0,31.0,27.2
+Mid-market,Partner,19872846.0,23365474.0,34.9,34.7
+SMB,Direct,31920938.0,36988135.0,37.5,37.5
+SMB,Distributor,30942995.0,35833982.0,35.4,35.5
+SMB,Online marketplace,41525478.0,45173860.0,34.0,30.5
+SMB,Partner,19285186.0,22485505.0,37.6,37.6
