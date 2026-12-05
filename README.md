@@ -1,5 +1,9 @@
 # Where is margin leaking? Automating analysis of 3 million sales lines
 
+> **[Open the live dashboard](https://devk-stack.github.io/Sales-data-automation-pipeline/dashboard.html)** · [Excel models](excel/) · [Tableau-ready extracts](tableau/) · [Charts](charts/)
+
+![Key chart](charts/01_revenue_vs_margin.png)
+
 > **Simulated data:** all figures in this project are generated for demonstration and clearly do not describe a real organization.
 
 ## The answer
@@ -23,9 +27,7 @@
 ## How we got there
 1. Generate (or load) the raw order-line export; clean it in SQL (drop missing customers and bad quantities, remove duplicate lines).
 
-> **[Open the live dashboard](https://devk-stack.github.io/Sales-data-automation-pipeline/dashboard.html)** · [Excel models](excel/) · [Tableau-ready extracts](tableau/) · [Charts](charts/)
 
-![Key chart](charts/01_revenue_vs_margin.png)
 2. Run nine DuckDB queries (monthly KPIs, discount bands, channel and segment margin, customer Pareto, what-if on a discount cap).
 3. Write charts, an interactive dashboard, a formula-driven Excel workbook, a native-PivotTable workbook, and Tableau-ready extracts.
 4. `run_monthly.py --month YYYY-MM` repeats the monthly report automatically.
@@ -54,5 +56,3 @@
 pip install pandas numpy duckdb matplotlib plotly xlsxwriter
 python generate_data.py     # builds data_raw/order_lines.csv (about 290 MB, not committed)
 python analysis.py
-python run_monthly.py --month 2026-10
-```
