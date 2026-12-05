@@ -22,6 +22,10 @@
 
 ## How we got there
 1. Generate (or load) the raw order-line export; clean it in SQL (drop missing customers and bad quantities, remove duplicate lines).
+
+> **[Open the live dashboard](https://devk-stack.github.io/Sales-data-automation-pipeline/dashboard.html)** · [Excel models](excel/) · [Tableau-ready extracts](tableau/) · [Charts](charts/)
+
+![Key chart](charts/01_revenue_vs_margin.png)
 2. Run nine DuckDB queries (monthly KPIs, discount bands, channel and segment margin, customer Pareto, what-if on a discount cap).
 3. Write charts, an interactive dashboard, a formula-driven Excel workbook, a native-PivotTable workbook, and Tableau-ready extracts.
 4. `run_monthly.py --month YYYY-MM` repeats the monthly report automatically.
